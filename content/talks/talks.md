@@ -39,6 +39,6 @@ weight = 4
 
 ----------
 
-published on: 01. July 2026
+published on: 01. August 2026
 
 ----------
