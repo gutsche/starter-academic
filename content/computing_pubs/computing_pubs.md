@@ -88,6 +88,6 @@ weight = 4
 
 ----------
 
-published on: 01. August 2026
+published on: 01. September 2026
 
 ----------
