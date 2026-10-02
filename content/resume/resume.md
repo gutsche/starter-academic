@@ -146,6 +146,6 @@ In my past LHC research, I have led searches for evidence of physics beyond the 
 
 ----------
 
-published on: 01. September 2026
+published on: 02. October 2026
 
 ----------
