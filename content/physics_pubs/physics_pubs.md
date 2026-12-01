@@ -52,6 +52,6 @@ weight = 4
 
 ----------
 
-published on: 01. November 2026
+published on: 01. December 2026
 
 ----------
